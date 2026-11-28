@@ -1,5 +1,287 @@
 [
   {
+    "date": "2026-11-29",
+    "id": "2026-11-29-anthropic-no-update",
+    "type": "no-update",
+    "vendor": "Anthropic",
+    "section": "vendor"
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-openai-no-update",
+    "type": "no-update",
+    "vendor": "OpenAI",
+    "section": "vendor"
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-google-no-update",
+    "type": "no-update",
+    "vendor": "Google / Google DeepMind",
+    "section": "vendor"
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-microsoft-no-update",
+    "type": "no-update",
+    "vendor": "Microsoft",
+    "section": "vendor"
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-meta-no-update",
+    "type": "no-update",
+    "vendor": "Meta",
+    "section": "vendor"
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-bug-hunter-d15",
+    "type": "followup",
+    "vendor": "elementalsouls",
+    "section": "community",
+    "title": "[続報 Day 15] elementalsouls/Claude-BugHunter — +1,372 stars で15日目も首位を維持するも、初の有意な下落",
+    "summary": "15日目で初の有意な減少 (-243/day)。累計★27,276。ピーク通過の可能性が浮上。",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "related_date": "2026-11-15",
+    "importance": "highlight",
+    "tags": [
+      "github-trending",
+      "claude-code",
+      "security",
+      "skills"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-spec-kit-d10",
+    "type": "followup",
+    "vendor": "GitHub",
+    "section": "community",
+    "title": "[続報 Day 10] github/spec-kit — グローバル Trending 離脱、Python のみ継続 (+517, ★152,693)",
+    "summary": "グローバルTrendingから圏外に。Python Trendingでは+517を維持。グローバル→言語別への「格下げ」段階に入った模様。",
+    "url": "https://github.com/github/spec-kit",
+    "related_date": "2026-11-20",
+    "importance": "highlight",
+    "tags": [
+      "github-trending",
+      "spec-driven-development",
+      "ai-coding"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-firecrawl-d10",
+    "type": "followup",
+    "vendor": "firecrawl",
+    "section": "community",
+    "title": "[続報 Day 10] firecrawl/firecrawl — +717 stars で10日連続グローバル Trending (★212,275)",
+    "summary": "10日間累計約9,100 stars超。AIエージェント向け知識調達インフラとしての地位が確立。",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "related_date": "2026-11-20",
+    "importance": "highlight",
+    "tags": [
+      "github-trending",
+      "ai-agent",
+      "web-scraping",
+      "data-infrastructure"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-superpowers-d12",
+    "type": "followup",
+    "vendor": "obra",
+    "section": "community",
+    "title": "[続報 Day 12] obra/superpowers — +809 stars で12日連続グローバル Trending (★329,087)",
+    "summary": "12日間累計約6,500 stars超。マルチエージェント対応スキルフレームワークの代表格として定着。",
+    "url": "https://github.com/obra/superpowers",
+    "related_date": "2026-11-18",
+    "importance": "standard",
+    "tags": [
+      "github-trending",
+      "agent-framework",
+      "skills",
+      "claude-code"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-cli-anything-d11",
+    "type": "followup",
+    "vendor": "HKUDS",
+    "section": "community",
+    "title": "[続報 Day 11] HKUDS/CLI-Anything — +561 stars で11日連続グローバル Trending (★67,510)",
+    "summary": "11日間累計約6,500 stars超。エージェントインフラ層のミドルウェアとして定着。",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "related_date": "2026-11-19",
+    "importance": "standard",
+    "tags": [
+      "github-trending",
+      "agent-infrastructure",
+      "cli",
+      "ai-agent"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-diagram-design-d10",
+    "type": "followup",
+    "vendor": "cathrynlavery",
+    "section": "community",
+    "title": "[続報 Day 10] cathrynlavery/diagram-design — +499 stars (★74,911)",
+    "summary": "52種類の図解スキルライブラリが10日連続Trending継続。",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "related_date": "2026-11-20",
+    "importance": "standard",
+    "tags": [
+      "github-trending",
+      "diagram",
+      "skills",
+      "ai-coding"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-last30days-d14",
+    "type": "followup",
+    "vendor": "mvanhorn",
+    "section": "community",
+    "title": "[続報 Day 14] mvanhorn/last30days-skill — +519 stars (★76,833)",
+    "summary": "複数プラットフォームにわたるトピック調査スキルが14日連続Trending継続。",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "related_date": "2026-11-16",
+    "importance": "standard",
+    "tags": [
+      "github-trending",
+      "research-skill",
+      "claude-code"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-autoclip-d9",
+    "type": "followup",
+    "vendor": "zhouxiaoka",
+    "section": "community",
+    "title": "[続報 Day 9] zhouxiaoka/autoclip — +517 stars (★18,109)",
+    "summary": "AI動画クリップ化ツール+MCPサーバーが9日連続Trending。",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "related_date": "2026-11-21",
+    "importance": "minor",
+    "tags": [
+      "github-trending",
+      "video-ai",
+      "mcp"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-minimind-d11",
+    "type": "followup",
+    "vendor": "jingyaogong",
+    "section": "community",
+    "title": "[続報 Day 11] jingyaogong/minimind — +391 stars (★72,562)",
+    "summary": "64MパラメータLLMを2時間で学習するプロジェクトが11日連続Trending。",
+    "url": "https://github.com/jingyaogong/minimind",
+    "related_date": "2026-11-19",
+    "importance": "minor",
+    "tags": [
+      "github-trending",
+      "llm-training",
+      "small-llm"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-affine-d10",
+    "type": "followup",
+    "vendor": "toeverything",
+    "section": "community",
+    "title": "[続報 Day 10] toeverything/AFFiNE — +495 stars (★79,885)",
+    "summary": "プライバシーファーストのオープンソース知識ベースが10日連続Trending。",
+    "url": "https://github.com/toeverything/AFFiNE",
+    "related_date": "2026-11-20",
+    "importance": "minor",
+    "tags": [
+      "github-trending",
+      "knowledge-base",
+      "productivity"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-stitch-skills-d14",
+    "type": "followup",
+    "vendor": "Google",
+    "section": "community",
+    "title": "[続報 Day 14] google-labs-code/stitch-skills — +293 stars (★13,891)",
+    "summary": "Google公式StitchMCPスキルライブラリが14日連続Trending。",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "related_date": "2026-11-16",
+    "importance": "minor",
+    "tags": [
+      "github-trending",
+      "mcp",
+      "google",
+      "skills"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-opensre-d9",
+    "type": "followup",
+    "vendor": "Tracer-Cloud",
+    "section": "community",
+    "title": "[続報 Day 9] Tracer-Cloud/opensre — +270 stars (★16,402)",
+    "summary": "CI/CD信頼性エージェントが9日連続Trending。",
+    "url": "https://github.com/Tracer-Cloud/opensre",
+    "related_date": "2026-11-21",
+    "importance": "minor",
+    "tags": [
+      "github-trending",
+      "ci-cd",
+      "agent",
+      "sre"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-cursor-plugins-d12",
+    "type": "followup",
+    "vendor": "cursor",
+    "section": "community",
+    "title": "[続報 Day 12] cursor/plugins — +214 stars (★20,178)",
+    "summary": "Cursor公式プラグイン仕様・コレクションが12日連続Trending。",
+    "url": "https://github.com/cursor/plugins",
+    "related_date": "2026-11-18",
+    "importance": "minor",
+    "tags": [
+      "github-trending",
+      "cursor",
+      "plugins",
+      "ai-coding"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "id": "2026-11-29-openvino-d10",
+    "type": "followup",
+    "vendor": "Intel",
+    "section": "community",
+    "title": "[続報 Day 10] openvinotoolkit/openvino — +111 stars (★13,033)",
+    "summary": "Intel AI推論最適化ツールキットが10日連続Trending。",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "related_date": "2026-11-20",
+    "importance": "minor",
+    "tags": [
+      "github-trending",
+      "inference",
+      "optimization",
+      "intel"
+    ]
+  },
+  {
     "date": "2026-11-22",
     "id": "2026-11-22-anthropic-no-update",
     "type": "no-update",
